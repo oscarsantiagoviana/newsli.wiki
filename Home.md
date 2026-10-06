@@ -48,7 +48,9 @@ Key properties:
 ## Quick start (summary)
 
 1. Build (or take a release) and run `sli_installer.exe` → pick the
-   game's folder.
+   game's folder. **Zero trace**: no registry, no system state, nothing
+   outside the chosen folder — and uninstall removes everything deployed
+   and deletes itself.
 2. Provide the two NVIDIA runtime DLLs (user-provided; see the README's
    *Proprietary NVIDIA components* table for files, hashes, placement).
 3. Launch the game, launch `sli_panel.exe`, F6 → enable **Offload to
